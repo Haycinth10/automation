@@ -1,0 +1,52 @@
+{
+  "capturedAt": "2026-12-23T10:08:44.585Z",
+  "sourceReport": "playwright-report/index.html",
+  "reportGeneratedAt": "12/23/2026, 7:05:32 PM",
+  "reportTotalTime": "1.0m",
+  "counts": {
+    "all": 35,
+    "passed": 35,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "totalListedTests": 35,
+  "applicationTests": 34,
+  "setupTests": 1,
+  "mockedScenarioTitles": [
+    "TC-12 | A mocked completed operation shows the Operation Completed state and enables Collection Report",
+    "TC-15 | A mocked history server error degrades gracefully to the empty route state",
+    "TC-16 | A mocked operation-status server error still renders the route planning shell"
+  ],
+  "detailScreenshotTest": "TC-13 | Collection Report opens and can be cancelled without saving records",
+  "screenshots": [
+    {
+      "file": "docs/evidence/playwright-report-overview.png",
+      "description": "Top of the Playwright HTML report from the final run: summary counters and first test rows.",
+      "width": 1440,
+      "height": 900,
+      "bytes": 113979
+    },
+    {
+      "file": "docs/evidence/playwright-report-full-list.png",
+      "description": "Full Playwright HTML report list of all 35 tests from the final run at 1440x3300.",
+      "width": 1440,
+      "height": 3300,
+      "bytes": 432029
+    },
+    {
+      "file": "docs/evidence/playwright-report-mocked-filter.png",
+      "description": "Report filtered with the built-in search for \"mocked\" titles, showing the mocked-scenario tests and their durations.",
+      "width": 1440,
+      "height": 360,
+      "bytes": 45487
+    },
+    {
+      "file": "docs/evidence/playwright-report-test-detail.png",
+      "description": "Detail view of TC-13 in the report: title, spec location, duration, and recorded test steps.",
+      "width": 1440,
+      "height": 900,
+      "bytes": 79539
+    }
+  ]
+}

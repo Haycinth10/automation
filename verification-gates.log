@@ -1,0 +1,72 @@
+﻿EcoRoute Playwright - verification gates
+Captured: 2026-12-23 18:26:18 +09:00
+
+> npm run typecheck
+
+> playwright-ecoroute@1.0.0 typecheck
+> tsc --noEmit
+exit code: 0
+
+> npm run verify:tests
+
+> playwright-ecoroute@1.0.0 verify:tests
+> node scripts/verify-test-ids.mjs
+
+Spec files scanned: 13
+Application tests found: 34
+Unique IDs: 34
+Sequential from TC-01: true
+PASS: Test ID governance checks passed.
+exit code: 0
+
+> npm run verify:matrix
+
+> playwright-ecoroute@1.0.0 verify:matrix
+> node scripts/verify-matrix.mjs
+
+Matrix rows: 34
+Test declarations: 34
+Spec files scanned: 13
+PASS: Matrix matches all actual test declarations (ID, title, spec path, priority, module).
+exit code: 0
+
+> npx playwright test --list
+[dotenv@17.2.3] injecting env (3) from .env -- tip: Γ£à audit secrets and track compliance: https://dotenvx.com/ops
+Listing tests:
+  [setup] ΓÇ║ auth\auth.setup.ts:9:1 ΓÇ║ Auth setup (not counted): authenticate and save storage state
+  [unauthenticated] ΓÇ║ e2e\auth\login-validation.spec.ts:4:1 ΓÇ║ TC-07 | Forgot password with an empty email shows a required-field error
+  [unauthenticated] ΓÇ║ e2e\auth\login-validation.spec.ts:15:1 ΓÇ║ TC-08 | Sign up with empty required fields shows the first validation error
+  [unauthenticated] ΓÇ║ e2e\auth\login.spec.ts:6:1 ΓÇ║ TC-01 | Login succeeds with valid test credentials and opens the dashboard
+  [unauthenticated] ΓÇ║ e2e\auth\login.spec.ts:18:1 ΓÇ║ TC-02 | Login rejects an invalid password with a validation error
+  [unauthenticated] ΓÇ║ e2e\auth\login.spec.ts:29:1 ΓÇ║ TC-03 | Login with empty username and password shows a required-field error
+  [unauthenticated] ΓÇ║ e2e\auth\logout.spec.ts:8:1 ΓÇ║ TC-06 | Logout clears the session and protects the dashboard afterward
+  [unauthenticated] ΓÇ║ e2e\auth\session.spec.ts:4:1 ΓÇ║ TC-04 | Unauthenticated access to the dashboard redirects to the login page
+  [unauthenticated] ΓÇ║ e2e\auth\session.spec.ts:14:1 ΓÇ║ TC-05 | Unauthenticated access to account settings redirects to the login page
+  [unauthenticated] ΓÇ║ e2e\auth\session.spec.ts:24:1 ΓÇ║ TC-34 | Unauthenticated deep link to security settings redirects to login
+  [authenticated] ΓÇ║ e2e\booking-or-trips\route-actions.spec.ts:6:1 ΓÇ║ TC-13 | Collection Report opens and can be cancelled without saving records
+  [authenticated] ΓÇ║ e2e\booking-or-trips\route-actions.spec.ts:23:1 ΓÇ║ TC-14 | Collection Report keeps Save Records disabled when no areas are assigned
+  [authenticated] ΓÇ║ e2e\dashboard\dashboard.spec.ts:4:1 ΓÇ║ TC-18 | Dashboard renders summary cards, history controls, AI insight fallback, and collection map
+  [authenticated] ΓÇ║ e2e\profile-or-settings\responsive-and-errors.spec.ts:14:3 ΓÇ║ mobile viewports ΓÇ║ TC-29 | Mobile dashboard renders the header, summary cards, and logout without horizontal overflow
+  [authenticated] ΓÇ║ e2e\profile-or-settings\responsive-and-errors.spec.ts:26:3 ΓÇ║ mobile viewports ΓÇ║ TC-30 | Mobile route planning renders the empty state and summary cards without horizontal overflow
+  [authenticated] ΓÇ║ e2e\profile-or-settings\responsive-and-errors.spec.ts:40:3 ΓÇ║ mobile viewports ΓÇ║ TC-31 | Mobile waste data renders the heading and filters without horizontal overflow
+  [authenticated] ΓÇ║ e2e\profile-or-settings\responsive-and-errors.spec.ts:54:3 ΓÇ║ desktop API error resilience ΓÇ║ TC-32 | Dashboard with failed insights and waste APIs still renders its summary shell
+  [authenticated] ΓÇ║ e2e\profile-or-settings\responsive-and-errors.spec.ts:66:3 ΓÇ║ desktop API error resilience ΓÇ║ TC-33 | Route planning with a failed status API still renders its empty state
+  [authenticated] ΓÇ║ e2e\profile-or-settings\settings-account.spec.ts:4:1 ΓÇ║ TC-23 | Settings redirects to the account tab and displays account details
+  [authenticated] ΓÇ║ e2e\profile-or-settings\settings-account.spec.ts:22:1 ΓÇ║ TC-24 | Edit profile opens with current values and can be cancelled without saving
+  [authenticated] ΓÇ║ e2e\profile-or-settings\settings-account.spec.ts:42:1 ΓÇ║ TC-27 | Delete Account opens a confirmation with a password field and can be cancelled
+  [authenticated] ΓÇ║ e2e\profile-or-settings\settings-data.spec.ts:4:1 ΓÇ║ TC-26 | Data Preferences shows data overview, export options, and clears-data dialog can be cancelled
+  [authenticated] ΓÇ║ e2e\profile-or-settings\settings-security.spec.ts:4:1 ΓÇ║ TC-25 | Security page shows the password form and validates an empty submission
+  [authenticated] ΓÇ║ e2e\profile-or-settings\settings-security.spec.ts:21:1 ΓÇ║ TC-28 | Security page lists active sessions and logout options
+  [authenticated] ΓÇ║ e2e\profile-or-settings\waste-data.spec.ts:5:1 ΓÇ║ TC-19 | Waste Data Analytics shows the area list, empty states, and table headers
+  [authenticated] ΓÇ║ e2e\profile-or-settings\waste-data.spec.ts:23:1 ΓÇ║ TC-20 | Waste Data filter by Biodegradable applies the selection and keeps the empty result message
+  [authenticated] ΓÇ║ e2e\profile-or-settings\waste-data.spec.ts:34:1 ΓÇ║ TC-21 | Waste Data area search with a non-matching term keeps the empty result message
+  [authenticated] ΓÇ║ e2e\profile-or-settings\waste-data.spec.ts:45:1 ΓÇ║ TC-22 | Import Data opens the CSV upload modal and can be cancelled
+  [authenticated] ΓÇ║ e2e\routes\route-results.spec.ts:10:1 ΓÇ║ TC-12 | A mocked completed operation shows the Operation Completed state and enables Collection Report
+  [authenticated] ΓÇ║ e2e\routes\route-results.spec.ts:22:1 ΓÇ║ TC-15 | A mocked history server error degrades gracefully to the empty route state
+  [authenticated] ΓÇ║ e2e\routes\route-results.spec.ts:34:1 ΓÇ║ TC-16 | A mocked operation-status server error still renders the route planning shell
+  [authenticated] ΓÇ║ e2e\routes\route-results.spec.ts:46:1 ΓÇ║ TC-17 | A not-started operation with waste data shows Start Operation and no completed state
+  [authenticated] ΓÇ║ e2e\routes\route-search.spec.ts:6:1 ΓÇ║ TC-09 | Route planning shows the empty state and summary cards when no operation exists
+  [authenticated] ΓÇ║ e2e\routes\route-search.spec.ts:24:1 ΓÇ║ TC-10 | Route planning search with a non-matching term keeps the empty state
+  [authenticated] ΓÇ║ e2e\routes\route-search.spec.ts:36:1 ΓÇ║ TC-11 | Route planning date picker navigates months and selecting the available day closes it
+Total: 35 tests in 14 files
+exit code: 0

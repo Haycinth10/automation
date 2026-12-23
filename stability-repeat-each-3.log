@@ -1,0 +1,162 @@
+﻿[dotenv@17.2.3] injecting env (3) from .env -- tip: ≡ƒôí add observability to secrets: https://dotenvx.com/ops
+
+Running 103 tests using 2 workers
+
+node.exe : (node:46672) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:46672) Wa... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8076) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒöÉ prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒöÉ prevent building .env in docker: https://dotenvx.com/prebuild
+  ok   2 [unauthenticated] ΓÇ║ tests\e2e\auth\login-validation.spec.ts:4:1 ΓÇ║ TC-07 | Forgot password with an empty email shows a required-field error (4.1s)
+  ok   1 [setup] ΓÇ║ tests\auth\auth.setup.ts:9:1 ΓÇ║ Auth setup (not counted): authenticate and save storage state (5.3s)
+  ok   3 [unauthenticated] ΓÇ║ tests\e2e\auth\login-validation.spec.ts:15:1 ΓÇ║ TC-08 | Sign up with empty required fields shows the first validation error (2.2s)
+(node:26956) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ΓÜÖ∩╕Å  write to custom object with { processEnv: myObject }
+  ok   4 [unauthenticated] ΓÇ║ tests\e2e\auth\login.spec.ts:18:1 ΓÇ║ TC-02 | Login rejects an invalid password with a validation error (3.5s)
+  ok   6 [unauthenticated] ΓÇ║ tests\e2e\auth\login.spec.ts:29:1 ΓÇ║ TC-03 | Login with empty username and password shows a required-field error (2.4s)
+  ok   5 [unauthenticated] ΓÇ║ tests\e2e\auth\login.spec.ts:6:1 ΓÇ║ TC-01 | Login succeeds with valid test credentials and opens the dashboard (4.1s)
+  ok   8 [unauthenticated] ΓÇ║ tests\e2e\auth\session.spec.ts:4:1 ΓÇ║ TC-04 | Unauthenticated access to the dashboard redirects to the login page (2.7s)
+  ok   9 [unauthenticated] ΓÇ║ tests\e2e\auth\session.spec.ts:14:1 ΓÇ║ TC-05 | Unauthenticated access to account settings redirects to the login page (2.0s)
+  ok  10 [unauthenticated] ΓÇ║ tests\e2e\auth\session.spec.ts:24:1 ΓÇ║ TC-34 | Unauthenticated deep link to security settings redirects to login (2.6s)
+  ok   7 [unauthenticated] ΓÇ║ tests\e2e\auth\logout.spec.ts:8:1 ΓÇ║ TC-06 | Logout clears the session and protects the dashboard afterward (8.3s)
+(node:1092) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒöÉ encrypt with Dotenvx: https://dotenvx.com
+(node:48228) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ΓÜÖ∩╕Å  override existing env vars with { override: true }
+  ok  11 [unauthenticated] ΓÇ║ tests\e2e\auth\login-validation.spec.ts:4:1 ΓÇ║ TC-07 | Forgot password with an empty email shows a required-field error (7.4s)
+  ok  12 [unauthenticated] ΓÇ║ tests\e2e\auth\login-validation.spec.ts:15:1 ΓÇ║ TC-08 | Sign up with empty required fields shows the first validation error (6.9s)
+  ok  13 [unauthenticated] ΓÇ║ tests\e2e\auth\login.spec.ts:6:1 ΓÇ║ TC-01 | Login succeeds with valid test credentials and opens the dashboard (13.4s)
+  ok  14 [unauthenticated] ΓÇ║ tests\e2e\auth\login.spec.ts:18:1 ΓÇ║ TC-02 | Login rejects an invalid password with a validation error (13.7s)
+  ok  15 [unauthenticated] ΓÇ║ tests\e2e\auth\login.spec.ts:29:1 ΓÇ║ TC-03 | Login with empty username and password shows a required-field error (4.9s)
+  ok  16 [unauthenticated] ΓÇ║ tests\e2e\auth\logout.spec.ts:8:1 ΓÇ║ TC-06 | Logout clears the session and protects the dashboard afterward (13.1s)
+  ok  18 [unauthenticated] ΓÇ║ tests\e2e\auth\session.spec.ts:14:1 ΓÇ║ TC-05 | Unauthenticated access to account settings redirects to the login page (3.1s)
+  ok  17 [unauthenticated] ΓÇ║ tests\e2e\auth\session.spec.ts:4:1 ΓÇ║ TC-04 | Unauthenticated access to the dashboard redirects to the login page (12.1s)
+  ok  19 [unauthenticated] ΓÇ║ tests\e2e\auth\session.spec.ts:24:1 ΓÇ║ TC-34 | Unauthenticated deep link to security settings redirects to login (2.3s)
+(node:52148) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒöÉ prevent committing .env to code: https://dotenvx.com/precommit
+(node:9020) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒùé∩╕Å backup and recover secrets: https://dotenvx.com/ops
+  ok  20 [unauthenticated] ΓÇ║ tests\e2e\auth\login-validation.spec.ts:4:1 ΓÇ║ TC-07 | Forgot password with an empty email shows a required-field error (1.0s)
+  ok  21 [unauthenticated] ΓÇ║ tests\e2e\auth\login-validation.spec.ts:15:1 ΓÇ║ TC-08 | Sign up with empty required fields shows the first validation error (1.7s)
+  ok  22 [unauthenticated] ΓÇ║ tests\e2e\auth\login.spec.ts:6:1 ΓÇ║ TC-01 | Login succeeds with valid test credentials and opens the dashboard (3.1s)
+  ok  23 [unauthenticated] ΓÇ║ tests\e2e\auth\login.spec.ts:18:1 ΓÇ║ TC-02 | Login rejects an invalid password with a validation error (2.5s)
+  ok  24 [unauthenticated] ΓÇ║ tests\e2e\auth\login.spec.ts:29:1 ΓÇ║ TC-03 | Login with empty username and password shows a required-field error (1.6s)
+  ok  26 [unauthenticated] ΓÇ║ tests\e2e\auth\session.spec.ts:4:1 ΓÇ║ TC-04 | Unauthenticated access to the dashboard redirects to the login page (1.7s)
+  ok  25 [unauthenticated] ΓÇ║ tests\e2e\auth\logout.spec.ts:8:1 ΓÇ║ TC-06 | Logout clears the session and protects the dashboard afterward (3.9s)
+  ok  27 [unauthenticated] ΓÇ║ tests\e2e\auth\session.spec.ts:14:1 ΓÇ║ TC-05 | Unauthenticated access to account settings redirects to the login page (1.6s)
+  ok  28 [unauthenticated] ΓÇ║ tests\e2e\auth\session.spec.ts:24:1 ΓÇ║ TC-34 | Unauthenticated deep link to security settings redirects to login (1.6s)
+(node:44728) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒôí add observability to secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: Γ£à audit secrets and track compliance: https://dotenvx.com/ops
+  ok  30 [authenticated] ΓÇ║ tests\e2e\booking-or-trips\route-actions.spec.ts:23:1 ΓÇ║ TC-14 | Collection Report keeps Save Records disabled when no areas are assigned (2.8s)
+  ok  29 [authenticated] ΓÇ║ tests\e2e\booking-or-trips\route-actions.spec.ts:6:1 ΓÇ║ TC-13 | Collection Report opens and can be cancelled without saving records (2.8s)
+  ok  32 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:14:3 ΓÇ║ mobile viewports ΓÇ║ TC-29 | Mobile dashboard renders the header, summary cards, and logout without horizontal overflow (1.8s)
+  ok  31 [authenticated] ΓÇ║ tests\e2e\dashboard\dashboard.spec.ts:4:1 ΓÇ║ TC-18 | Dashboard renders summary cards, history controls, AI insight fallback, and collection map (2.4s)
+  ok  33 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:26:3 ΓÇ║ mobile viewports ΓÇ║ TC-30 | Mobile route planning renders the empty state and summary cards without horizontal overflow (2.4s)
+  ok  34 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:40:3 ΓÇ║ mobile viewports ΓÇ║ TC-31 | Mobile waste data renders the heading and filters without horizontal overflow (2.3s)
+  ok  35 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:54:3 ΓÇ║ desktop API error resilience ΓÇ║ TC-32 | Dashboard with failed insights and waste APIs still renders its summary shell (1.9s)
+  ok  36 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:66:3 ΓÇ║ desktop API error resilience ΓÇ║ TC-33 | Route planning with a failed status API still renders its empty state (3.4s)
+  ok  37 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-account.spec.ts:4:1 ΓÇ║ TC-23 | Settings redirects to the account tab and displays account details (4.0s)
+  ok  38 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-account.spec.ts:22:1 ΓÇ║ TC-24 | Edit profile opens with current values and can be cancelled without saving (6.1s)
+  ok  39 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-account.spec.ts:42:1 ΓÇ║ TC-27 | Delete Account opens a confirmation with a password field and can be cancelled (8.0s)
+  ok  40 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-data.spec.ts:4:1 ΓÇ║ TC-26 | Data Preferences shows data overview, export options, and clears-data dialog can be cancelled (8.8s)
+  ok  41 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-security.spec.ts:4:1 ΓÇ║ TC-25 | Security page shows the password form and validates an empty submission (4.8s)
+  ok  42 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-security.spec.ts:21:1 ΓÇ║ TC-28 | Security page lists active sessions and logout options (3.2s)
+  ok  43 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:5:1 ΓÇ║ TC-19 | Waste Data Analytics shows the area list, empty states, and table headers (5.4s)
+  ok  44 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:23:1 ΓÇ║ TC-20 | Waste Data filter by Biodegradable applies the selection and keeps the empty result message (4.5s)
+  ok  45 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:34:1 ΓÇ║ TC-21 | Waste Data area search with a non-matching term keeps the empty result message (4.0s)
+  ok  46 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:45:1 ΓÇ║ TC-22 | Import Data opens the CSV upload modal and can be cancelled (4.1s)
+  ok  47 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:10:1 ΓÇ║ TC-12 | A mocked completed operation shows the Operation Completed state and enables Collection Report (5.4s)
+  ok  48 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:22:1 ΓÇ║ TC-15 | A mocked history server error degrades gracefully to the empty route state (3.6s)
+  ok  49 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:34:1 ΓÇ║ TC-16 | A mocked operation-status server error still renders the route planning shell (4.3s)
+  ok  50 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:46:1 ΓÇ║ TC-17 | A not-started operation with waste data shows Start Operation and no completed state (5.0s)
+  ok  51 [authenticated] ΓÇ║ tests\e2e\routes\route-search.spec.ts:6:1 ΓÇ║ TC-09 | Route planning shows the empty state and summary cards when no operation exists (4.5s)
+  ok  52 [authenticated] ΓÇ║ tests\e2e\routes\route-search.spec.ts:24:1 ΓÇ║ TC-10 | Route planning search with a non-matching term keeps the empty state (3.4s)
+(node:19336) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒöä add secrets lifecycle management: https://dotenvx.com/ops
+  ok  53 [authenticated] ΓÇ║ tests\e2e\routes\route-search.spec.ts:36:1 ΓÇ║ TC-11 | Route planning date picker navigates months and selecting the available day closes it (2.9s)
+(node:44404) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒùé∩╕Å backup and recover secrets: https://dotenvx.com/ops
+  ok  55 [authenticated] ΓÇ║ tests\e2e\booking-or-trips\route-actions.spec.ts:23:1 ΓÇ║ TC-14 | Collection Report keeps Save Records disabled when no areas are assigned (2.6s)
+  ok  56 [authenticated] ΓÇ║ tests\e2e\dashboard\dashboard.spec.ts:4:1 ΓÇ║ TC-18 | Dashboard renders summary cards, history controls, AI insight fallback, and collection map (1.6s)
+  ok  57 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:14:3 ΓÇ║ mobile viewports ΓÇ║ TC-29 | Mobile dashboard renders the header, summary cards, and logout without horizontal overflow (1.3s)
+  ok  58 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:26:3 ΓÇ║ mobile viewports ΓÇ║ TC-30 | Mobile route planning renders the empty state and summary cards without horizontal overflow (2.9s)
+  ok  54 [authenticated] ΓÇ║ tests\e2e\booking-or-trips\route-actions.spec.ts:6:1 ΓÇ║ TC-13 | Collection Report opens and can be cancelled without saving records (13.4s)
+  ok  59 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:40:3 ΓÇ║ mobile viewports ΓÇ║ TC-31 | Mobile waste data renders the heading and filters without horizontal overflow (3.1s)
+  ok  60 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:54:3 ΓÇ║ desktop API error resilience ΓÇ║ TC-32 | Dashboard with failed insights and waste APIs still renders its summary shell (2.2s)
+  ok  61 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:66:3 ΓÇ║ desktop API error resilience ΓÇ║ TC-33 | Route planning with a failed status API still renders its empty state (2.6s)
+  ok  62 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-account.spec.ts:4:1 ΓÇ║ TC-23 | Settings redirects to the account tab and displays account details (2.9s)
+  ok  63 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-account.spec.ts:22:1 ΓÇ║ TC-24 | Edit profile opens with current values and can be cancelled without saving (3.1s)
+  ok  64 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-account.spec.ts:42:1 ΓÇ║ TC-27 | Delete Account opens a confirmation with a password field and can be cancelled (3.4s)
+  ok  65 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-data.spec.ts:4:1 ΓÇ║ TC-26 | Data Preferences shows data overview, export options, and clears-data dialog can be cancelled (3.3s)
+  ok  66 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-security.spec.ts:4:1 ΓÇ║ TC-25 | Security page shows the password form and validates an empty submission (3.1s)
+  ok  67 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-security.spec.ts:21:1 ΓÇ║ TC-28 | Security page lists active sessions and logout options (2.6s)
+  ok  68 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:5:1 ΓÇ║ TC-19 | Waste Data Analytics shows the area list, empty states, and table headers (4.3s)
+  ok  69 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:23:1 ΓÇ║ TC-20 | Waste Data filter by Biodegradable applies the selection and keeps the empty result message (4.0s)
+  ok  70 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:34:1 ΓÇ║ TC-21 | Waste Data area search with a non-matching term keeps the empty result message (7.3s)
+  ok  71 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:45:1 ΓÇ║ TC-22 | Import Data opens the CSV upload modal and can be cancelled (7.3s)
+  ok  72 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:10:1 ΓÇ║ TC-12 | A mocked completed operation shows the Operation Completed state and enables Collection Report (5.1s)
+  ok  73 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:22:1 ΓÇ║ TC-15 | A mocked history server error degrades gracefully to the empty route state (6.3s)
+  ok  74 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:34:1 ΓÇ║ TC-16 | A mocked operation-status server error still renders the route planning shell (8.3s)
+  ok  75 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:46:1 ΓÇ║ TC-17 | A not-started operation with waste data shows Start Operation and no completed state (8.6s)
+  ok  76 [authenticated] ΓÇ║ tests\e2e\routes\route-search.spec.ts:6:1 ΓÇ║ TC-09 | Route planning shows the empty state and summary cards when no operation exists (6.1s)
+  ok  77 [authenticated] ΓÇ║ tests\e2e\routes\route-search.spec.ts:24:1 ΓÇ║ TC-10 | Route planning search with a non-matching term keeps the empty state (5.0s)
+(node:48344) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: Γ£à audit secrets and track compliance: https://dotenvx.com/ops
+  ok  78 [authenticated] ΓÇ║ tests\e2e\routes\route-search.spec.ts:36:1 ΓÇ║ TC-11 | Route planning date picker navigates months and selecting the available day closes it (4.7s)
+(node:30244) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ≡ƒöÉ encrypt with Dotenvx: https://dotenvx.com
+  ok  79 [authenticated] ΓÇ║ tests\e2e\booking-or-trips\route-actions.spec.ts:6:1 ΓÇ║ TC-13 | Collection Report opens and can be cancelled without saving records (6.3s)
+  ok  81 [authenticated] ΓÇ║ tests\e2e\dashboard\dashboard.spec.ts:4:1 ΓÇ║ TC-18 | Dashboard renders summary cards, history controls, AI insight fallback, and collection map (7.7s)
+  ok  80 [authenticated] ΓÇ║ tests\e2e\booking-or-trips\route-actions.spec.ts:23:1 ΓÇ║ TC-14 | Collection Report keeps Save Records disabled when no areas are assigned (11.3s)
+  ok  82 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:14:3 ΓÇ║ mobile viewports ΓÇ║ TC-29 | Mobile dashboard renders the header, summary cards, and logout without horizontal overflow (3.6s)
+  ok  83 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:26:3 ΓÇ║ mobile viewports ΓÇ║ TC-30 | Mobile route planning renders the empty state and summary cards without horizontal overflow (5.5s)
+  ok  84 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:40:3 ΓÇ║ mobile viewports ΓÇ║ TC-31 | Mobile waste data renders the heading and filters without horizontal overflow (8.3s)
+  ok  85 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:54:3 ΓÇ║ desktop API error resilience ΓÇ║ TC-32 | Dashboard with failed insights and waste APIs still renders its summary shell (13.1s)
+  ok  86 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\responsive-and-errors.spec.ts:66:3 ΓÇ║ desktop API error resilience ΓÇ║ TC-33 | Route planning with a failed status API still renders its empty state (14.0s)
+  ok  87 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-account.spec.ts:4:1 ΓÇ║ TC-23 | Settings redirects to the account tab and displays account details (9.5s)
+  ok  88 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-account.spec.ts:22:1 ΓÇ║ TC-24 | Edit profile opens with current values and can be cancelled without saving (6.9s)
+  ok  89 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-account.spec.ts:42:1 ΓÇ║ TC-27 | Delete Account opens a confirmation with a password field and can be cancelled (6.2s)
+  ok  90 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-data.spec.ts:4:1 ΓÇ║ TC-26 | Data Preferences shows data overview, export options, and clears-data dialog can be cancelled (8.0s)
+  ok  91 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-security.spec.ts:4:1 ΓÇ║ TC-25 | Security page shows the password form and validates an empty submission (5.5s)
+  ok  92 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\settings-security.spec.ts:21:1 ΓÇ║ TC-28 | Security page lists active sessions and logout options (5.8s)
+  ok  93 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:5:1 ΓÇ║ TC-19 | Waste Data Analytics shows the area list, empty states, and table headers (10.7s)
+  ok  94 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:23:1 ΓÇ║ TC-20 | Waste Data filter by Biodegradable applies the selection and keeps the empty result message (12.6s)
+  ok  95 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:34:1 ΓÇ║ TC-21 | Waste Data area search with a non-matching term keeps the empty result message (9.7s)
+  ok  96 [authenticated] ΓÇ║ tests\e2e\profile-or-settings\waste-data.spec.ts:45:1 ΓÇ║ TC-22 | Import Data opens the CSV upload modal and can be cancelled (9.9s)
+  ok  97 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:10:1 ΓÇ║ TC-12 | A mocked completed operation shows the Operation Completed state and enables Collection Report (7.8s)
+  ok  98 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:22:1 ΓÇ║ TC-15 | A mocked history server error degrades gracefully to the empty route state (4.6s)
+  ok  99 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:34:1 ΓÇ║ TC-16 | A mocked operation-status server error still renders the route planning shell (3.5s)
+  ok 100 [authenticated] ΓÇ║ tests\e2e\routes\route-results.spec.ts:46:1 ΓÇ║ TC-17 | A not-started operation with waste data shows Start Operation and no completed state (3.0s)
+  ok 101 [authenticated] ΓÇ║ tests\e2e\routes\route-search.spec.ts:6:1 ΓÇ║ TC-09 | Route planning shows the empty state and summary cards when no operation exists (2.9s)
+  ok 102 [authenticated] ΓÇ║ tests\e2e\routes\route-search.spec.ts:24:1 ΓÇ║ TC-10 | Route planning search with a non-matching term keeps the empty state (10.1s)
+  ok 103 [authenticated] ΓÇ║ tests\e2e\routes\route-search.spec.ts:36:1 ΓÇ║ TC-11 | Route planning date picker navigates months and selecting the available day closes it (11.2s)
+
+  103 passed (4.8m)
+
+---
+Command: npx playwright test --repeat-each=3 --retries=0
+Run finished (log last written): 2026-12-23 18:18:44 +09:00
+Result: 103 passed = 102 application test executions (34 tests x 3) + 1 setup test execution (setup dependency ran once), 0 failed, 0 skipped, 0 flaky
+Reported duration: 4.8m (2 workers)
+Exit code: 0
+Note: The Playwright HTML report from this repeat run was later overwritten by the fresh final npm test run (35 tests).
